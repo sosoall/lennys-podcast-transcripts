@@ -163,6 +163,8 @@ Here are some projects that have been built using this transcript archive:
 
 **[Lenny's Knowledge Graph](https://lennysgraph.vercel.app/)** by [Eze Actis Grosso](https://www.linkedin.com/in/fractionaltech/) - Explore concepts, frameworks, guests, and books across 330+ episodes. Find connections, ask questions, and get answers with the exact episode and timestamp—click straight to that moment on YouTube.
 
+**[Lenny's Green Room](https://lenny-green-room-mvp.vercel.app)** by [sosoall](https://github.com/sosoall) - An AI simulator that helps founders practice their pitch with Lenny before they get on any podcasts or shows. 
+
 Have you built something with these transcripts? Open a PR to add your project to this list!
 
 ## Disclaimer
